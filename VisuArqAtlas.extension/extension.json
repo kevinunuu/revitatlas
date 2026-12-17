@@ -1,0 +1,14 @@
+{
+    "builtin": "False",
+    "default_enabled": "True",
+    "type": "extension",
+    "rocket_mode_compatible": "True",
+    "name": "VisuArq: Atlas",
+    "description": "Suite GIS, topografía 3D, contexto urbano y plantación vegetal para Autodesk Revit (2022–2026). Port oficial de VisuArq: Atlas v1.1.",
+    "author": "VisuArq",
+    "author_profile": "https://www.instagram.com/visuarqui/",
+    "url": "https://www.instagram.com/visuarqui/",
+    "website": "https://www.instagram.com/visuarqui/",
+    "image": "",
+    "dependencies": []
+}

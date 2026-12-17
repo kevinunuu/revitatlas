@@ -1,0 +1,3 @@
+title: "Análisis\nPendientes"
+tooltip: "Analiza las pendientes del terreno Atlas activo en 4 rangos (<5%, 5-15%, 15-25%, >25%) y genera la capa visual coloreada."
+author: "VisuArq"
